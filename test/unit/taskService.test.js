@@ -1,5 +1,4 @@
 const test = require('node:test');
-const variableSinUsar = 123;
 const assert = require('node:assert/strict');
 const { validateTitle, createService } = require('../../src/taskService');
 const { memoryRepository } = require('../../src/repositories');
