@@ -1,4 +1,3 @@
-
 name: Publicar imagen en GHCR
 
 on:
@@ -11,7 +10,6 @@ permissions:
   contents: read
 
 jobs:
-
   verify:
     name: Verificar proyecto
     runs-on: ubuntu-latest
